@@ -347,7 +347,8 @@
     "https://t.me/cosmetologich/2449",
     "https://t.me/cosmetologiainside/2771",
     "https://t.me/cosmetologich/2453",
-    "https://www.healio.com/news/optometry/20261130/vitamin-a-products-could-increase-eye-pain-dryness"
+    "https://www.healio.com/news/optometry/20261130/vitamin-a-products-could-increase-eye-pain-dryness",
+    "https://pubmed.ncbi.nlm.nih.gov/43105801/"
   ],
   "posted_titles": [
     "the common mistake that could make aging joints hurt more",
@@ -697,11 +698,12 @@
     "[photo] клинический атлас для косметологов «морфотипы старения лица» пять классических вариант [...]",
     "[video] коррекция губ филлером: результаты через один и шесть месяцев",
     "[photo] тёмные круги под глазами: почему применение кремов не всегда является эффективным решением",
-    "vitamin a products could increase eye pain, dryness, review finds"
+    "vitamin a products could increase eye pain, dryness, review finds",
+    "mesh-guided self-assembly of centimeter-scale, cell-derived human dermis"
   ],
   "site_index": 2,
   "tg_index": 3,
   "last_source": "site",
-  "science_index": 3,
-  "next_category": "science"
+  "science_index": 2,
+  "next_category": "tg"
 }
