@@ -383,7 +383,8 @@
     "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified",
     "https://t.me/cosmetologich/2717",
     "https://t.me/cosmetologiainside/3087",
-    "https://t.me/cosmetologiainside/3086"
+    "https://t.me/cosmetologiainside/3086",
+    "https://doi.org/10.64898/2026.12.04.26369652"
   ],
   "posted_titles": [
     "the common mistake that could make aging joints hurt more",
@@ -769,11 +770,12 @@
     "an eye for an exam? smart glasses banned from dse, with violators disqualified",
     "[video] холодная аргоновая плазма — от омоложения до дерматологии",
     "этот пилинг в видео получается как аналог прх",
-    "не лишай розовый жибера"
+    "не лишай розовый жибера",
+    "[препринт] service availability, readiness, accessibility, and utilisation for neglected tropical diseases of the skin: a cross-sectional evaluation in atwima mponua district, ghana"
   ],
-  "site_index": 0,
-  "tg_index": 0,
+  "site_index": 1,
+  "tg_index": 1,
   "last_source": "site",
-  "science_index": 0,
+  "science_index": 4,
   "next_category": "tg"
 }
