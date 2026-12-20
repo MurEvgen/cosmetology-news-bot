@@ -773,9 +773,9 @@
     "не лишай розовый жибера",
     "[препринт] service availability, readiness, accessibility, and utilisation for neglected tropical diseases of the skin: a cross-sectional evaluation in atwima mponua district, ghana"
   ],
-  "site_index": 1,
-  "tg_index": 1,
+  "site_index": 2,
+  "tg_index": 2,
   "last_source": "site",
-  "science_index": 4,
-  "next_category": "tg"
+  "science_index": 0,
+  "next_category": "site"
 }
